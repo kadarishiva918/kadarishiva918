@@ -16,9 +16,3 @@ Discord Instagram LinkedIn Pinterest X email
 
 💻 Tech Stack:
 Java JavaScript GraphQL C Python R TypeScript HTML5 CSS3 Apache Groovy Markdown AWS Azure Cloudflare Firebase Oracle Google Cloud Anaconda Apache Spark Apache Hadoop Apache Hive Apache Kafka Django FastAPI Jinja Flask Flutter NodeJS React Snowflake Apache AmazonDynamoDB Firebase Postgres SurrealDB Supabase MySQL MongoDB Neo4J MicrosoftSQLServer Canva Adobe Pandas TensorFlow NumPy scikit-learn Matplotlib Git GitHub Cisco Grafana Docker Kubernetes Postman
-
-📊 GitHub Stats:
-
-
-
-
